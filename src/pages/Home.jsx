@@ -3,38 +3,33 @@ import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import { FEATURES } from "../data";
 
-const ROOMS = [
-  ["201", "o,o,d"], ["202", "o,e"], ["203", "d,o,o"],
-  ["204", "o,o,e,d"], ["205", "o,o"], ["206", "e,o,e"],
-].map(([number, statuses]) => ({ number, beds: statuses.split(",") }));
+const PAINS = [
+  { icon: "XL", title: "Too many Excel sheets", problem: "Occupancy, rent and meter readings live in different files.", outcome: "One live record connects every property, room, tenant and charge." },
+  { icon: "BK", title: "Paper registers everywhere", problem: "Finding an old payment or tenant detail takes time.", outcome: "Searchable tenant histories replace notebooks and loose receipts." },
+  { icon: "₹", title: "Awkward rent follow-ups", problem: "You repeatedly call or message tenants to ask for payment.", outcome: "Invoices, due dates and scheduled reminders make follow-up consistent." },
+  { icon: "?", title: "No clear answer", problem: "Staff cannot quickly say which bed is free or who still owes rent.", outcome: "Live dashboards show occupancy, dues and work needing attention." },
+  { icon: "WA", title: "Operations lost in chats", problem: "Complaints, notices and updates disappear in busy groups.", outcome: "Maintenance, announcements and communication stay connected to records." },
+  { icon: "ID", title: "Documents in folders", problem: "IDs, agreements and family details are hard to control safely.", outcome: "Private documents use property and role-based access." },
+];
 
-function BedMap() {
-  const beds = ROOMS.flatMap((room) => room.beds);
-  const occupied = beds.filter((bed) => bed !== "e").length;
-  const due = beds.filter((bed) => bed === "d").length;
+const OUTCOMES = [
+  ["01", "Know what is happening", "See occupied rooms, available beds, unpaid invoices and open work without calling your staff."],
+  ["02", "Collect with consistency", "Generate invoices, record every payment and send reminders from a repeatable process."],
+  ["03", "Keep a reliable history", "Move tenants in and out while preserving leases, documents, payments and communication."],
+];
+
+function ProductSnapshot() {
   return (
-    <div className="map" role="img" aria-label={`Sample bed map: ${occupied} of ${beds.length} beds occupied, ${due} with rent due`}>
-      <div className="map-head"><strong>Sample PG, second floor</strong><span>Sample data</span></div>
-      <div className="rooms">
-        {ROOMS.map((room) => (
-          <div className="room" key={room.number}>
-            <b>Room {room.number}</b>
-            <div className="beds">
-              {room.beds.map((bed, index) => <span key={index} className={`bed ${bed}`} />)}
-            </div>
-            <small>{room.beds.filter((bed) => bed === "e").length} free of {room.beds.length}</small>
-          </div>
-        ))}
+    <div className="product-snapshot" aria-label="Illustration of the Stayflow operations dashboard">
+      <div className="snapshot-top"><span><i />Stayflow overview</span><small>Today</small></div>
+      <div className="snapshot-stats">
+        <div><small>Occupied beds</small><strong>42</strong><em>of 48</em></div>
+        <div><small>Rent collected</small><strong>₹2.4L</strong><em>this month</em></div>
+        <div><small>Needs attention</small><strong>6</strong><em>items</em></div>
       </div>
-      <div className="legend">
-        <span><i className="bed o" />Occupied</span>
-        <span><i className="bed d" />Rent due</span>
-        <span><i className="bed e" />Free</span>
-      </div>
-      <div className="map-foot">
-        <div><b>{occupied}/{beds.length}</b><span>beds occupied</span></div>
-        <div><b>{beds.length - occupied}</b><span>beds free</span></div>
-        <div><b>{due}</b><span>rents due</span></div>
+      <div className="snapshot-content">
+        <div className="snapshot-chart"><span>Monthly collections</span><div className="bars"><i /><i /><i /><i /><i /><i /></div></div>
+        <div className="snapshot-list"><span>Today</span><p><i className="ok" />3 payments recorded</p><p><i className="warn" />2 rents due</p><p><i />1 room available</p></div>
       </div>
     </div>
   );
@@ -43,76 +38,69 @@ function BedMap() {
 export default function Home() {
   const [featureId, setFeatureId] = useState(FEATURES[0].id);
   const feature = FEATURES.find((item) => item.id === featureId);
-  const problems = [
-    ["Rent in a notebook", "One clear invoice and payment record per tenant."],
-    ["Dues in WhatsApp chats", "Automatic reminders and overdue alerts."],
-    ["Readings in Excel", "Meter readings flow into the next invoice."],
-    ["Empty beds nobody counts", "Live occupancy for every room and bed."],
-  ];
 
   return (
     <>
       <Seo
-        title="PG and Apartment Management Software"
-        description="Manage rooms, beds, tenants, rent, payments, maintenance and WhatsApp reminders with Stayflow."
+        title="Property Management Without Spreadsheets and Registers"
+        description="Replace property spreadsheets, paper registers and manual rent follow-ups with Stayflow for rooms, tenants, billing, payments and operations."
         path="/"
-        structuredData={{
-          "@context": "https://schema.org",
-          "@type": "SoftwareApplication",
-          name: "Stayflow",
-          applicationCategory: "BusinessApplication",
-          operatingSystem: "Web",
-          description: "Property management software for PG, hostel, co-living and apartment operators.",
-        }}
+        structuredData={{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Stayflow", applicationCategory: "BusinessApplication", operatingSystem: "Web", description: "Property management software for PG, hostel, co-living and apartment operators." }}
       />
-      <section className="hero">
-        <div className="wrap hero-grid">
-          <div>
-            <div className="eyebrow">PG, hostel, co-living and apartment software</div>
-            <h1>Run your PG or apartment from <em>one place</em>.</h1>
-            <p className="lead">Rooms, beds, tenants, rent, payments, maintenance and WhatsApp reminders in one system.</p>
-            <div className="cta-row">
-              <Link className="btn primary" to="/demo">Book a free demo</Link>
-              <Link className="btn ghost" to="/features">See all features</Link>
-            </div>
-            <div className="chips">
-              <span className="chip">Multi-property</span>
-              <span className="chip">Razorpay and Stripe</span>
-              <span className="chip">WhatsApp reminders</span>
-              <span className="chip">Four languages</span>
-            </div>
+      <section className="hero hero-visual">
+        <img className="hero-photo" src="/assets/images/stayflow-property-manager.jpg" alt="Property manager using a laptop at a modern co-living property" fetchPriority="high" />
+        <div className="hero-shade" />
+        <div className="wrap hero-copy">
+          <div className="eyebrow light">Property operations, finally under control</div>
+          <h1>Stop managing properties from <em>memory, notebooks and Excel.</em></h1>
+          <p className="lead">Stayflow gives PG, hostel, co-living and apartment operators one reliable place for rooms, tenants, rent, payments and daily work.</p>
+          <div className="cta-row">
+            <Link className="btn primary" to="/demo">Book a free demo <span aria-hidden="true">→</span></Link>
+            <Link className="btn glass" to="/features">Explore the platform</Link>
           </div>
-          <BedMap />
+          <div className="hero-proof"><span>✓ Multi-property</span><span>✓ Guided setup</span><span>✓ Tenant portal</span></div>
         </div>
       </section>
-      <section className="band alt">
+
+      <section className="trust-strip" aria-label="Stayflow coverage"><div className="wrap"><span>One operating system for</span><b>PGs</b><i /> <b>Hostels</b><i /> <b>Co-living</b><i /> <b>Apartments</b></div></section>
+
+      <section className="band problem-story">
         <div className="wrap">
-          <div className="eyebrow">Why operators switch</div>
-          <h2 className="h2">Spreadsheets and chat groups stop working at about the third building.</h2>
-          <div className="problem">
-            {problems.map(([before, after]) => (
-              <div key={before}><s>{before}</s><b>{after}</b></div>
-            ))}
+          <div className="section-intro split-intro"><div><div className="eyebrow">The real problem</div><h2 className="h2">Your property grew. Your way of working did not.</h2></div><p className="lead">What works for one building becomes risky across more rooms, residents and staff. Stayflow replaces scattered work with a process your team can follow.</p></div>
+          <div className="pain-layout">
+            <figure className="editorial-image"><img src="/assets/images/property-record-chaos.jpg" alt="Property operator working through paper ledgers, spreadsheets and receipts" loading="lazy" /><figcaption>When records are scattered, every simple answer takes longer.</figcaption></figure>
+            <div className="pain-list">
+              {PAINS.slice(0, 4).map((item) => <article key={item.title}><span>{item.icon}</span><div><h3>{item.title}</h3><p>{item.problem}</p><strong>{item.outcome}</strong></div></article>)}
+            </div>
           </div>
+          <div className="pain-extra">{PAINS.slice(4).map((item) => <article key={item.title}><span>{item.icon}</span><div><h3>{item.title}</h3><p>{item.problem} <strong>{item.outcome}</strong></p></div></article>)}</div>
         </div>
       </section>
-      <section className="band" id="features">
+
+      <section className="band dark-band">
+        <div className="wrap outcome-grid">
+          <div><div className="eyebrow light">A calmer operation</div><h2 className="h2">Start each day knowing what needs attention.</h2><p className="lead">Your team works from the same information, owners get a clear view and tenants receive a more professional experience.</p><Link className="text-link light" to="/about">Why we are building Stayflow →</Link></div>
+          <div className="outcome-list">{OUTCOMES.map(([number,title,text]) => <article key={number}><span>{number}</span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
+        </div>
+      </section>
+
+      <section className="band product-proof">
+        <div className="wrap proof-grid">
+          <div><div className="eyebrow">One source of truth</div><h2 className="h2">See the business, then act.</h2><p className="lead">Stayflow turns daily activity into a clear operating view: occupancy, collections, dues and tasks in one place.</p><ul className="check-list"><li>Portfolio and property-level views</li><li>Current occupancy and availability</li><li>Invoices, balances and receipts</li><li>Scheduled communication and task history</li></ul></div>
+          <ProductSnapshot />
+        </div>
+      </section>
+
+      <section className="band alt" id="features">
         <div className="wrap">
-          <div className="eyebrow">Features</div>
-          <h2 className="h2">Everything the platform does, by area.</h2>
-          <div className="tabs" role="tablist" aria-label="Feature areas">
-            {FEATURES.map((item) => (
-              <button key={item.id} role="tab" className="tab" aria-selected={item.id === featureId} onClick={() => setFeatureId(item.id)}>
-                {item.tab}
-              </button>
-            ))}
-          </div>
-          <div className="panel" role="tabpanel">
-            <div><h3>{feature.title}</h3><p className="lead">{feature.lead}</p></div>
-            <ul className="points">{feature.points.map((point) => <li key={point}>{point}</li>)}</ul>
-          </div>
+          <div className="section-intro"><div className="eyebrow">Connected platform</div><h2 className="h2">Every part of the rental journey, connected.</h2><p className="lead">Choose an area to see how Stayflow keeps your operational records together.</p></div>
+          <div className="tabs" role="tablist" aria-label="Feature areas">{FEATURES.map((item) => <button key={item.id} role="tab" className="tab" aria-selected={item.id === featureId} onClick={() => setFeatureId(item.id)}>{item.tab}</button>)}</div>
+          <div className="panel feature-panel" role="tabpanel"><div><span className="panel-number">0{FEATURES.findIndex((item) => item.id === featureId) + 1}</span><h3>{feature.title}</h3><p className="lead">{feature.lead}</p></div><ul className="points">{feature.points.map((point) => <li key={point}>{point}</li>)}</ul></div>
+          <div className="center-cta"><Link className="btn ghost" to="/features">See every feature</Link></div>
         </div>
       </section>
+
+      <section className="band final-cta"><div className="wrap"><div><div className="eyebrow light">Ready for a better way?</div><h2>Bring one property. Leave the spreadsheets behind.</h2><p>We will show you the workflow using your actual property type and help plan the move from your current records.</p></div><Link className="btn primary" to="/demo">Book your free demo →</Link></div></section>
     </>
   );
 }

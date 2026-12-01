@@ -11,12 +11,12 @@ export default function Layout() {
   }, [location.pathname]);
 
   const nav = [
+    ["About", "/about"],
     ["Features", "/features"],
     ["Who it is for", "/for-pg-hostels"],
     ["Resident portal", "/resident-portal"],
     ["Pricing", "/pricing"],
     ["Services", "/services"],
-    ["FAQ", "/faq"],
   ];
 
   return (
@@ -54,8 +54,8 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer>
-        <div className="wrap">
-          <div>
+        <div className="wrap footer-grid">
+          <div className="footer-brand">
             <Link className="brand" to="/" aria-label="Stayflow home">
               <i aria-hidden="true">
                 <img src="/assets/stayflow-mark.svg" alt="" />
@@ -63,11 +63,29 @@ export default function Layout() {
               Stayflow
             </Link>
             <p style={{ marginTop: "12px" }}>
-              Property management software for PG, hostel, co-living and apartment operators.
+              One reliable place for rooms, residents, rent and everyday property operations.
             </p>
           </div>
-          <p>Tenant documents are stored privately and access is limited by role and property.</p>
+          <div className="footer-links">
+            <strong>Explore</strong>
+            <Link to="/about">About us</Link>
+            <Link to="/features">Features</Link>
+            <Link to="/for-pg-hostels">Who it is for</Link>
+            <Link to="/pricing">Pricing</Link>
+          </div>
+          <div className="footer-links">
+            <strong>Support</strong>
+            <Link to="/services">Setup services</Link>
+            <Link to="/faq">FAQs</Link>
+            <Link to="/demo">Book a demo</Link>
+            {CONFIG.appUrl && <a href={CONFIG.appUrl}>Sign in</a>}
+          </div>
+          <div className="footer-note">
+            <strong>Built for responsible operations</strong>
+            <p>Tenant documents stay private, with access limited by role and property.</p>
+          </div>
         </div>
+        <div className="wrap footer-bottom"><span>© {new Date().getFullYear()} Stayflow</span><span>PG · Hostel · Co-living · Apartments</span></div>
       </footer>
     </>
   );

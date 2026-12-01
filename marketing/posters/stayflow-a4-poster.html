@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stayflow A4 Street Poster</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 210mm; min-height: 297mm; background: #111b34; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    body { font-family: Inter, Arial, sans-serif; color: #14213d; }
+    .poster { width: 210mm; height: 297mm; overflow: hidden; background: #f5f8fc; position: relative; display: grid; grid-template-rows: 20mm 94mm 1fr 43mm; }
+    .topbar { padding: 5mm 12mm; display: flex; align-items: center; justify-content: space-between; background: #f5f8fc; }
+    .brand { display: flex; align-items: center; gap: 3mm; font: 800 7mm "Bricolage Grotesque", Arial; color: #17233f; }
+    .brand img { width: 10mm; height: 10mm; }
+    .audience { font-size: 2.9mm; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: #486079; }
+    .hero { position: relative; overflow: hidden; background: #111b34; }
+    .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(12,25,50,.98) 0%,rgba(12,25,50,.92) 47%,rgba(12,25,50,.25) 80%,rgba(12,25,50,.08)); }
+    .hero-copy { position: relative; z-index: 1; width: 62%; padding: 8mm 0 6mm 12mm; color: white; }
+    .kicker { display: inline-block; color: #78ceff; font-size: 3mm; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4mm; }
+    h1 { font: 800 11.8mm/.92 "Bricolage Grotesque", Arial; letter-spacing: -.04em; margin: 0; }
+    h1 span { color: #7ad1ff; }
+    .hero p { margin: 4mm 0 0; max-width: 44ch; color: #dce8f5; font-size: 3.7mm; line-height: 1.4; }
+    .value { padding: 9mm 12mm 7mm; display: grid; grid-template-rows: auto 1fr auto; gap: 6mm; }
+    .value-head { display: flex; align-items: end; justify-content: space-between; gap: 8mm; }
+    h2 { margin: 0; font: 800 8.5mm/1 "Bricolage Grotesque", Arial; letter-spacing: -.03em; max-width: 16ch; }
+    .value-head p { color: #5c6b7e; font-size: 3.5mm; line-height: 1.45; max-width: 62mm; margin: 0; }
+    .benefits { display: grid; grid-template-columns: repeat(3,1fr); gap: 4mm; }
+    .benefit { border: .4mm solid #cbd8e6; border-radius: 4mm; padding: 5mm 4.5mm; background: white; min-width: 0; }
+    .icon { width: 10mm; height: 10mm; border-radius: 3mm; display: grid; place-items: center; margin-bottom: 4mm; background: #e4f5ff; color: #087cc5; font-size: 3mm; font-weight: 800; }
+    .benefit b { display: block; font: 700 4.2mm/1.08 "Bricolage Grotesque", Arial; min-height: 10mm; }
+    .benefit p { color: #5d6b7c; font-size: 3.1mm; line-height: 1.38; margin: 2.5mm 0 0; }
+    .feature-line { display: flex; justify-content: center; gap: 3mm; flex-wrap: wrap; }
+    .feature-line span { border-radius: 99px; padding: 2.2mm 3.6mm; background: #e8eef6; color: #35465b; font-size: 2.7mm; font-weight: 600; }
+    .cta { background: #111b34; color: white; padding: 7mm 12mm; display: grid; grid-template-columns: 1fr 52mm; align-items: center; gap: 8mm; }
+    .cta small { color: #79d1ff; font-size: 2.7mm; letter-spacing: .13em; text-transform: uppercase; font-weight: 700; }
+    .cta h3 { font: 800 8mm/1.02 "Bricolage Grotesque", Arial; margin: 2mm 0; letter-spacing: -.025em; }
+    .cta p { margin: 0; color: #cbd7e6; font-size: 3.3mm; }
+    .contact { background: #1ea8ff; color: #09213b; border-radius: 4mm; padding: 5mm; text-align: center; box-shadow: 0 2mm 7mm rgba(0,0,0,.18); }
+    .contact b { display: block; font: 800 5.4mm/1.05 "Bricolage Grotesque", Arial; }
+    .contact span { display: block; margin-top: 2.5mm; padding-top: 2.5mm; border-top: .35mm solid rgba(9,33,59,.3); font-size: 3.1mm; font-weight: 700; overflow-wrap: anywhere; }
+    @media screen { body { margin: 18px auto; box-shadow: 0 20px 70px rgba(0,0,0,.25); } }
+    @media print { body { margin: 0; box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <header class="topbar">
+      <div class="brand"><img src="assets/stayflow-mark.svg" alt="">Stayflow</div>
+      <div class="audience">For PG · Hostel · Co-living · Apartment owners</div>
+    </header>
+    <section class="hero">
+      <img src="assets/stayflow-property-manager.jpg" alt="">
+      <div class="hero-copy">
+        <div class="kicker">Property management, simplified</div>
+        <h1>Still managing your PG with <span>Excel, notebooks & WhatsApp?</span></h1>
+        <p>Bring rooms, tenants, rent, payments and everyday work into one reliable system.</p>
+      </div>
+    </section>
+    <section class="value">
+      <div class="value-head">
+        <h2>Know the answer. Take action.</h2>
+        <p>Stop searching files and repeatedly asking staff. Stayflow gives you a clear operating view.</p>
+      </div>
+      <div class="benefits">
+        <article class="benefit"><div class="icon">BED</div><b>Know every vacancy</b><p>See occupied rooms and available beds without calling anyone.</p></article>
+        <article class="benefit"><div class="icon">₹</div><b>Know who has paid</b><p>Track invoices, balances, receipts and overdue rent in one place.</p></article>
+        <article class="benefit"><div class="icon">ID</div><b>Find every record</b><p>Keep tenant details, leases and documents searchable and secure.</p></article>
+      </div>
+      <div class="feature-line"><span>Automatic invoices</span><span>Rent reminders</span><span>Maintenance tracking</span><span>Tenant portal</span><span>Multi-property</span></div>
+    </section>
+    <footer class="cta">
+      <div><small>See it with your property</small><h3>Book a free 15-minute demo.</h3><p>No complicated setup talk. We will show the workflow using your rooms and current process.</p></div>
+      <div class="contact"><b>READY TO SIMPLIFY?</b><span>stayflowtech@gmail.com</span></div>
+    </footer>
+  </main>
+</body>
+</html>

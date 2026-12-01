@@ -8,6 +8,7 @@ import Pricing from "./pages/Pricing";
 import Services from "./pages/Services";
 import FAQ from "./pages/FAQ";
 import Demo from "./pages/Demo";
+import About from "./pages/About";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="services" element={<Services />} />
         <Route path="faq" element={<FAQ />} />
         <Route path="demo" element={<Demo />} />
+        <Route path="about" element={<About />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
