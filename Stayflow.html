@@ -1094,7 +1094,6 @@
         email: "",
         appUrl:
           "" /* Set the deployed application login URL to show Sign in. */,
-        whatsapp: "" /* digits with country code, for example 919876543210 */,
       };
 
       const NAV = [
@@ -1170,17 +1169,17 @@
           id: "msg",
           tab: "Reminders and automation",
           title: "Let the system do the repeat work",
-          lead: "Email and WhatsApp messages go out on schedules you control.",
+          lead: "Email reminders and notices go out on schedules you control.",
           points: [
             "Reusable email templates with placeholders for tenant, room, invoice and payment",
             "Reminders, overdue alerts, statements and payment receipts",
             "Lease expiry notices at 90, 60 and 30 days",
             "Maintenance updates when a ticket is created, assigned or completed",
-            "Each owner sets which tasks run, on which channel and at what time",
-            "Run logs and WhatsApp delivery analytics",
+            "Each owner sets which tasks run and at what time",
+            "Run logs and email delivery history",
           ],
           setup:
-            "WhatsApp runs on an approved Twilio account and sender. Email uses your own SMTP details.",
+            "Email delivery uses your own SMTP details.",
         },
         {
           id: "port",
@@ -1243,7 +1242,7 @@
               "Add electricity or water readings and let the charge flow into the next invoice.",
             ],
             [
-              "Reminders on WhatsApp",
+              "Email reminders",
               "Send rent reminders and overdue alerts without typing each one.",
             ],
           ],
@@ -1329,8 +1328,8 @@
           "Razorpay and Stripe, set up per property. Checkout is in INR today. You need your own merchant account with the provider.",
         ],
         [
-          "How are WhatsApp and email messages sent?",
-          "WhatsApp goes through Twilio and email through your own SMTP account. We can set both up for you.",
+          "How are email messages sent?",
+          "Email uses your own SMTP account. We can help you set it up.",
         ],
         [
           "Who can see tenant documents and data?",
@@ -1459,7 +1458,7 @@
               </div>
               <h1>Run your PG or apartment from <em>one place</em>.</h1>
               <p class="lead">
-                Rooms, beds, tenants, rent, payments, maintenance and WhatsApp
+                Rooms, beds, tenants, rent, payments, maintenance and email
                 reminders in one system, with a responsive workspace for owners,
                 staff and residents.
               </p>
@@ -1470,7 +1469,7 @@
               <div class="chips">
                 <span class="chip">Multi-property</span
                 ><span class="chip">Razorpay and Stripe</span>
-                <span class="chip">WhatsApp reminders</span
+                <span class="chip">Email reminders</span
                 ><span class="chip">English, Telugu, Hindi, Kannada</span>
               </div>
             </div>
@@ -1485,7 +1484,7 @@
             "Rent in a notebook",
             "One clear invoice and payment record per tenant.",
           ],
-          ["Dues in WhatsApp chats", "Automatic reminders and overdue alerts."],
+          ["Dues in scattered chats", "Automatic email reminders and overdue alerts."],
           ["Readings in Excel", "Meter readings flow into the next invoice."],
           [
             "Empty beds nobody counts",
@@ -1708,7 +1707,7 @@
                 <p>Optional pieces, set up for you.</p>
                 <ul>
                   <li>Online payments</li>
-                  <li>WhatsApp reminders</li>
+                  <li>Email reminders</li>
                   <li>Managed hosting</li>
                 </ul>
               </div>
@@ -1732,8 +1731,8 @@
             "Connect Razorpay or Stripe and test a payment before you go live.",
           ],
           [
-            "WhatsApp and email setup",
-            "Configure Twilio WhatsApp and SMTP, and review the message templates.",
+            "Email setup",
+            "Configure SMTP and review the message templates.",
           ],
           [
             "Customisation",
@@ -1814,7 +1813,7 @@
         const copy = async () => {
           try {
             await navigator.clipboard.writeText(msg);
-            setCopied("Copied. Paste it into WhatsApp or email.");
+            setCopied("Copied. Paste it into an email.");
           } catch (err) {
             if (ta.current) {
               ta.current.focus();
@@ -1831,12 +1830,6 @@
             "&body=" +
             encodeURIComponent(msg)
           : "";
-        const wa = CONFIG.whatsapp
-          ? "https://wa.me/" +
-            CONFIG.whatsapp +
-            "?text=" +
-            encodeURIComponent(msg)
-          : "";
         return html`<section class="band alt" id="demo">
           <div class="wrap demo">
             <div>
@@ -1849,9 +1842,6 @@
               <div class="contact">
                 ${CONFIG.email
                   ? html`<div>Email: <code>${CONFIG.email}</code></div>`
-                  : null}
-                ${CONFIG.whatsapp
-                  ? html`<div>WhatsApp: <code>+${CONFIG.whatsapp}</code></div>`
                   : null}
               </div>
             </div>
@@ -1930,15 +1920,6 @@
                       </button>
                       ${mail
                         ? html`<a class="btn ghost" href=${mail}>Open email</a>`
-                        : null}
-                      ${wa
-                        ? html`<a
-                            class="btn primary"
-                            href=${wa}
-                            target="_blank"
-                            rel="noopener"
-                            >Open WhatsApp</a
-                          >`
                         : null}
                     </div>
                     ${copied

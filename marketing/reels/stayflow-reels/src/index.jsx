@@ -1,10 +1,13 @@
 import React from "react";
 import {StayflowAnimated01} from "./animated-reel";
+import {StayflowReel02} from "./reel-02";
+import {TransitionSeries, linearTiming} from "@remotion/transitions";
+import {fade as crossfade} from "@remotion/transitions/fade";
 import {
   AbsoluteFill,
+  Audio,
   Composition,
   Img,
-  Sequence,
   interpolate,
   registerRoot,
   spring,
@@ -26,11 +29,9 @@ const C = {
 
 const font = "'Arial', 'Helvetica Neue', sans-serif";
 
-const fade = (frame, duration) =>
-  interpolate(frame, [0, 18, duration - 18, duration], [0, 1, 1, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+// Keep scene boundaries opaque. Fading each scene to zero exposed the
+// composition background for a frame and appeared as flicker on phones.
+const fade = () => 1;
 
 const rise = (frame, fps, delay = 0, distance = 60) => {
   const value = spring({frame: frame - delay, fps, config: {damping: 18, stiffness: 120}});
@@ -184,15 +185,19 @@ const CTA = ({duration}) => {
 };
 
 export const StayflowReel01 = () => {
-  const scene = 150;
+  const scene = 160;
+  const transition = () => <TransitionSeries.Transition presentation={crossfade()} timing={linearTiming({durationInFrames: 12})} />;
   return (
     <AbsoluteFill style={{background: C.navy}}>
-      <Sequence from={0} durationInFrames={scene}><Hook duration={scene} /></Sequence>
-      <Sequence from={scene} durationInFrames={scene}><ChaosToClarity duration={scene} /></Sequence>
-      <Sequence from={scene * 2} durationInFrames={scene}><OutcomeScene duration={scene} tag="Occupancy" title="Know every vacancy" accent={C.blue} type="occupancy">See occupied rooms and available beds without calling your staff.</OutcomeScene></Sequence>
-      <Sequence from={scene * 3} durationInFrames={scene}><OutcomeScene duration={scene} tag="Billing" title="Know who has paid" accent={C.amber} type="rent">Track invoices, balances, receipts and scheduled reminders.</OutcomeScene></Sequence>
-      <Sequence from={scene * 4} durationInFrames={scene}><OutcomeScene duration={scene} tag="Records" title="Find the full history" accent={C.green} type="records">Keep every tenant, payment and maintenance record connected.</OutcomeScene></Sequence>
-      <Sequence from={scene * 5} durationInFrames={scene}><CTA duration={scene} /></Sequence>
+      <Audio src={staticFile("music/close-up-mixkit.mp3")} volume={(f) => interpolate(f, [0, 18, 840, 899], [0, 0.16, 0.16, 0], {extrapolateLeft: "clamp", extrapolateRight: "clamp"})} />
+      <TransitionSeries>
+        <TransitionSeries.Sequence durationInFrames={scene}><Hook duration={scene} /></TransitionSeries.Sequence>{transition()}
+        <TransitionSeries.Sequence durationInFrames={scene}><ChaosToClarity duration={scene} /></TransitionSeries.Sequence>{transition()}
+        <TransitionSeries.Sequence durationInFrames={scene}><OutcomeScene duration={scene} tag="Occupancy" title="Know every vacancy" accent={C.blue} type="occupancy">See occupied rooms and available beds without calling your staff.</OutcomeScene></TransitionSeries.Sequence>{transition()}
+        <TransitionSeries.Sequence durationInFrames={scene}><OutcomeScene duration={scene} tag="Billing" title="Know who has paid" accent={C.amber} type="rent">Track invoices, balances, receipts and scheduled reminders.</OutcomeScene></TransitionSeries.Sequence>{transition()}
+        <TransitionSeries.Sequence durationInFrames={scene}><OutcomeScene duration={scene} tag="Records" title="Find the full history" accent={C.green} type="records">Keep every tenant, payment and maintenance record connected.</OutcomeScene></TransitionSeries.Sequence>{transition()}
+        <TransitionSeries.Sequence durationInFrames={scene}><CTA duration={scene} /></TransitionSeries.Sequence>
+      </TransitionSeries>
     </AbsoluteFill>
   );
 };
@@ -200,6 +205,7 @@ export const StayflowReel01 = () => {
 const Root = () => (<>
   <Composition id="StayflowReel01" component={StayflowReel01} durationInFrames={900} fps={30} width={1080} height={1920} />
   <Composition id="StayflowAnimated01" component={StayflowAnimated01} durationInFrames={900} fps={30} width={1080} height={1920} />
+  <Composition id="StayflowReel02" component={StayflowReel02} durationInFrames={900} fps={30} width={1080} height={1920} />
 </>);
 
 registerRoot(Root);

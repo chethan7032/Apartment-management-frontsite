@@ -5,7 +5,7 @@ export default function Services() {
     ["Hosting and deployment", "Host and manage the platform, or deploy it on your server."],
     ["Data migration", "Move rooms, tenants and balances from Excel."],
     ["Payment setup", "Connect Razorpay or Stripe and test a payment."],
-    ["WhatsApp and email setup", "Configure Twilio WhatsApp and SMTP."],
+    ["Email automation setup", "Configure SMTP and scheduled reminders."],
     ["Customisation", "Adapt templates, fields and workflows."],
     ["Training and support", "Train staff and provide launch support."],
   ];

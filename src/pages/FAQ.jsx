@@ -13,7 +13,7 @@ export default function FAQ() {
   };
   return (
     <>
-      <Seo title="Frequently Asked Questions" description="Answers about Stayflow for PGs, apartments, payments, WhatsApp, data and hosting." path="/faq" structuredData={structuredData} />
+      <Seo title="Frequently Asked Questions" description="Answers about Stayflow for PGs, apartments, payments, email, data and hosting." path="/faq" structuredData={structuredData} />
       <section className="band">
         <div className="wrap">
           <div className="eyebrow">Questions</div>

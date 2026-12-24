@@ -5,7 +5,9 @@
     "render:reel01": "remotion render src/index.jsx StayflowReel01 out/stayflow-reel-01.mp4 --codec=h264 --crf=18",
     "still:reel01": "remotion still src/index.jsx StayflowReel01 out/stayflow-reel-01-cover.png --frame=75",
     "render:animated01": "remotion render src/index.jsx StayflowAnimated01 out/stayflow-animated-01.mp4 --codec=h264 --crf=18",
-    "still:animated01": "remotion still src/index.jsx StayflowAnimated01 out/stayflow-animated-01-cover.png --frame=60"
+    "still:animated01": "remotion still src/index.jsx StayflowAnimated01 out/stayflow-animated-01-cover.png --frame=60",
+    "render:reel02": "remotion render src/index.jsx StayflowReel02 out/stayflow-reel-02.mp4 --codec=h264 --crf=18",
+    "still:reel02": "remotion still src/index.jsx StayflowReel02 out/stayflow-reel-02-cover.png --frame=70"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.548",

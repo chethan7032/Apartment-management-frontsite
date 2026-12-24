@@ -59,14 +59,13 @@ export const FEATURES = [
     id: "msg",
     tab: "Automation",
     title: "Let the system do the repeat work",
-    lead: "Email and WhatsApp messages go out on schedules you control.",
+    lead: "Email reminders go out on schedules you control.",
     points: [
       "Reusable email templates",
       "Rent and overdue reminders",
       "Lease expiry notices",
       "Maintenance notifications",
       "Scheduled tasks",
-      "WhatsApp delivery analytics",
     ],
   },
   {
@@ -90,6 +89,6 @@ export const FAQ_ITEMS = [
   ["Can I manage more than one property?", "Yes. Switch between individual properties and a combined portfolio."],
   ["Do my tenants need to install an app?", "No. Tenants use the responsive browser-based resident portal."],
   ["Which payment gateways are supported?", "Razorpay and Stripe can be configured per property. Checkout is in INR."],
-  ["How are WhatsApp and email messages sent?", "WhatsApp uses Twilio and email uses SMTP configured for your account."],
+  ["How are email reminders sent?", "Email uses SMTP configured for your account."],
   ["Can you move Excel data?", "Yes. Data migration from spreadsheets is part of our setup services."],
 ];

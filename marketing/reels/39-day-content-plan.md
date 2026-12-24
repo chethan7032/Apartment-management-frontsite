@@ -1,4 +1,4 @@
-# Stayflow: 30-day Instagram Reel plan
+# Stayflow: 39-day Instagram Reel plan
 
 Each reel focuses on one clear problem or outcome. The target length is 25–35 seconds in a 9:16 format.
 
@@ -24,7 +24,7 @@ Each reel focuses on one clear problem or outcome. The target length is 25–35 
 | 18 | Visitor records | Replace the paper visitor register. |
 | 19 | Lease-expiry reminders | Never discover an expiring lease too late. |
 | 20 | Overdue-rent reminders | Follow up consistently without awkward manual chasing. |
-| 21 | Email and WhatsApp automation | Send useful updates from the same workflow. |
+| 21 | Email automation | Send useful updates from the same workflow. |
 | 22 | Scheduled tasks | Let routine work run on time, every time. |
 | 23 | Reports | Turn daily records into useful business answers. |
 | 24 | Shared-room and bed management | Stop double-allocating beds in shared rooms. |
@@ -34,6 +34,15 @@ Each reel focuses on one clear problem or outcome. The target length is 25–35 
 | 28 | After Stayflow | One dashboard, clear responsibilities and fewer surprises. |
 | 29 | Moving existing data | Start from your current records and build a cleaner system. |
 | 30 | Demo invitation | See how Stayflow fits your property in 15 minutes. |
+| 31 | Security deposits | Know what was collected, adjusted and returned. |
+| 32 | Owner and staff accountability | See who updated each operational record. |
+| 33 | Monthly closing | Close the month with invoices, receipts and balances connected. |
+| 34 | Tenant experience | Give residents faster answers without repeated office visits. |
+| 35 | Handling late fees | Apply clear rent rules consistently and transparently. |
+| 36 | Daily owner overview | Start the day knowing occupancy, collections and open work. |
+| 37 | Data privacy and permissions | Keep sensitive tenant records limited to the right roles. |
+| 38 | Why operators switch | Replace scattered tools with one accountable workflow. |
+| 39 | Customer conversation | Invite a local operator to share their biggest management challenge. |
 
 ## Publishing pattern
 

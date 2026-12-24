@@ -15,9 +15,9 @@ Create the cover image with:
 
     npm run still:reel01
 
-The export intentionally has no music so a currently trending Instagram audio
-can be selected while publishing. Keep music volume low enough for the on-screen
-message to remain the focus.
+The exported reels include the low-volume track **Close Up** by Michael Ramir C.
+under the Mixkit Stock Music Free License. See `MUSIC-LICENSE.md` for the source
+and license record.
 
 ## Animated template 01 — One clear flow
 
@@ -32,3 +32,14 @@ Render with:
 Create its cover with:
 
     npm run still:animated01
+
+## Reel 02 — Who Stayflow is for
+
+The second campaign topic introduces Stayflow to PG owners, hostel operators,
+co-living teams and apartment managers.
+
+    npm run render:reel02
+    npm run still:reel02
+
+All scene changes use overlapping 12-frame crossfades. This avoids transparent
+or abrupt dark-to-light boundary frames that can look like flicker on phones.

@@ -16,7 +16,7 @@ export default function Pricing() {
               <ul><li>Guided setup</li><li>Spreadsheet migration</li><li>Direct team support</li></ul>
             </div>
             <div className="card"><h3>Per property plan</h3><p>Features are switched on per owner.</p><ul><li>Apartment or PG property</li><li>Staff and tenant accounts</li><li>Reports and statements</li></ul></div>
-            <div className="card"><h3>Add-ons</h3><p>Optional pieces, set up for you.</p><ul><li>Online payments</li><li>WhatsApp reminders</li><li>Managed hosting</li></ul></div>
+            <div className="card"><h3>Add-ons</h3><p>Optional pieces, set up for you.</p><ul><li>Online payments</li><li>Email reminder setup</li><li>Managed hosting</li></ul></div>
           </div>
           <div className="cta-row" style={{ marginTop: "24px" }}>
             <Link className="btn primary" to="/demo">Discuss pricing</Link>

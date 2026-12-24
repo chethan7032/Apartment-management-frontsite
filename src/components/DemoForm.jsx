@@ -28,7 +28,7 @@ export default function DemoForm() {
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(message);
-      setCopied("Copied. Paste it into WhatsApp or email.");
+      setCopied("Copied. Paste it into an email.");
     } catch {
       textarea.current?.focus();
       textarea.current?.select();
@@ -39,9 +39,7 @@ export default function DemoForm() {
   const mail = CONFIG.email
     ? `mailto:${CONFIG.email}?subject=${encodeURIComponent(`${CONFIG.brand} demo request`)}&body=${encodeURIComponent(message)}`
     : "";
-  const whatsapp = CONFIG.whatsapp
-    ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`
-    : "";
+
 
   return (
     <form className="form" onSubmit={submit}>
@@ -50,7 +48,7 @@ export default function DemoForm() {
         <input id="f-name" value={values.name} onChange={set("name")} required />
       </div>
       <div className="field">
-        <label htmlFor="f-phone">Phone or WhatsApp</label>
+        <label htmlFor="f-phone">Phone</label>
         <input id="f-phone" inputMode="tel" value={values.phone} onChange={set("phone")} required />
       </div>
       <div className="field">
@@ -84,7 +82,6 @@ export default function DemoForm() {
           <div className="cta-row">
             <button className="btn ghost" type="button" onClick={copy}>Copy message</button>
             {mail && <a className="btn ghost" href={mail}>Open email</a>}
-            {whatsapp && <a className="btn primary" href={whatsapp} target="_blank" rel="noopener">Open WhatsApp</a>}
           </div>
           {copied && <p role="status" style={{ marginTop: "10px" }}>{copied}</p>}
         </div>

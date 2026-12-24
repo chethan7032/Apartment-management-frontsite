@@ -1,8 +1,10 @@
 import React from "react";
+import {TransitionSeries, linearTiming} from "@remotion/transitions";
+import {fade as crossfade} from "@remotion/transitions/fade";
 import {
   AbsoluteFill,
+  Audio,
   Img,
-  Sequence,
   interpolate,
   spring,
   staticFile,
@@ -28,8 +30,8 @@ const pop = (frame, fps, delay = 0) => {
   return {opacity: value, transform: `translateY(${(1 - value) * 80}px) scale(${0.82 + value * 0.18})`};
 };
 
-const wipe = (frame, duration) =>
-  interpolate(frame, [0, 12, duration - 12, duration], [0, 1, 1, 0], clamp);
+// Scene boundaries remain opaque to prevent single-frame flashes on mobile.
+const wipe = () => 1;
 
 const Icon = ({type, size = 54, color = P.ink}) => {
   const paths = {
@@ -160,13 +162,17 @@ const AnimatedCTA = ({duration}) => {
 };
 
 export const StayflowAnimated01 = () => {
-  const scene = 150;
+  const scene = 160;
+  const transition = () => <TransitionSeries.Transition presentation={crossfade()} timing={linearTiming({durationInFrames:12})}/>;
   return <AbsoluteFill style={{background:P.ink}}>
-    <Sequence from={0} durationInFrames={scene}><KineticHook duration={scene}/></Sequence>
-    <Sequence from={scene} durationInFrames={scene}><MergeScene duration={scene}/></Sequence>
-    <Sequence from={scene*2} durationInFrames={scene}><AudienceScene duration={scene}/></Sequence>
-    <Sequence from={scene*3} durationInFrames={scene}><FlowScene duration={scene}/></Sequence>
-    <Sequence from={scene*4} durationInFrames={scene}><ResultScene duration={scene}/></Sequence>
-    <Sequence from={scene*5} durationInFrames={scene}><AnimatedCTA duration={scene}/></Sequence>
+    <Audio src={staticFile("music/close-up-mixkit.mp3")} volume={(f) => interpolate(f, [0, 18, 840, 899], [0, 0.16, 0.16, 0], clamp)} />
+    <TransitionSeries>
+      <TransitionSeries.Sequence durationInFrames={scene}><KineticHook duration={scene}/></TransitionSeries.Sequence>{transition()}
+      <TransitionSeries.Sequence durationInFrames={scene}><MergeScene duration={scene}/></TransitionSeries.Sequence>{transition()}
+      <TransitionSeries.Sequence durationInFrames={scene}><AudienceScene duration={scene}/></TransitionSeries.Sequence>{transition()}
+      <TransitionSeries.Sequence durationInFrames={scene}><FlowScene duration={scene}/></TransitionSeries.Sequence>{transition()}
+      <TransitionSeries.Sequence durationInFrames={scene}><ResultScene duration={scene}/></TransitionSeries.Sequence>{transition()}
+      <TransitionSeries.Sequence durationInFrames={scene}><AnimatedCTA duration={scene}/></TransitionSeries.Sequence>
+    </TransitionSeries>
   </AbsoluteFill>;
 };
