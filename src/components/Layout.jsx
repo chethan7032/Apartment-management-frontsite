@@ -2,90 +2,74 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { CONFIG } from "../config";
 
+const NAV = [
+  ["Features", "/features"],
+  ["Who it is for", "/for-pg-hostels"],
+  ["Resident portal", "/resident-portal"],
+  ["Pricing", "/pricing"],
+  ["Setup", "/services"],
+];
+
+function Brand() {
+  return (
+    <Link className="brand" to="/" aria-label="Stayflow home">
+      <img src="/assets/stayflow-mark.svg" alt="" width="34" height="34" />
+      Stayflow
+    </Link>
+  );
+}
+
 export default function Layout() {
   const [open, setOpen] = useState(false);
-  const location = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
     setOpen(false);
-  }, [location.pathname]);
-
-  const nav = [
-    ["About", "/about"],
-    ["Features", "/features"],
-    ["Who it is for", "/for-pg-hostels"],
-    ["Resident portal", "/resident-portal"],
-    ["Pricing", "/pricing"],
-    ["Services", "/services"],
-  ];
+    const target = hash && document.getElementById(hash.slice(1));
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash]);
 
   return (
     <>
+      <a className="skip" href="#main">Skip to content</a>
       <header className="nav">
         <div className="wrap">
-          <Link className="brand" to="/" aria-label="Stayflow home">
-            <i aria-hidden="true">
-              <img src="/assets/stayflow-mark.svg" alt="" />
-            </i>
-            Stayflow
-          </Link>
-          <button
-            className="menu-btn"
-            aria-expanded={open}
-            aria-controls="links"
-            onClick={() => setOpen((value) => !value)}
-          >
+          <Brand />
+          <button className="menu-btn" type="button" aria-expanded={open} aria-controls="links" onClick={() => setOpen((value) => !value)}>
             {open ? "Close" : "Menu"}
           </button>
-          <nav id="links" className={`links${open ? " open" : ""}`}>
-            {nav.map(([label, to]) => (
-              <NavLink key={to} to={to}>
-                {label}
-              </NavLink>
-            ))}
-            {CONFIG.appUrl && <a href={CONFIG.appUrl}>Sign in</a>}
-            <Link className="btn primary" to="/demo">
-              Book a demo
-            </Link>
+          <nav id="links" className={`links${open ? " open" : ""}`} aria-label="Main">
+            {NAV.map(([label, to]) => <NavLink key={to} to={to}>{label}</NavLink>)}
+            <a href={CONFIG.appUrl}>Sign in</a>
+            <Link className="btn primary" to="/demo">Book a free demo</Link>
           </nav>
         </div>
       </header>
-      <main>
-        <Outlet />
-      </main>
+      <main id="main"><Outlet /></main>
       <footer>
         <div className="wrap footer-grid">
-          <div className="footer-brand">
-            <Link className="brand" to="/" aria-label="Stayflow home">
-              <i aria-hidden="true">
-                <img src="/assets/stayflow-mark.svg" alt="" />
-              </i>
-              Stayflow
-            </Link>
-            <p style={{ marginTop: "12px" }}>
-              One reliable place for rooms, residents, rent and everyday property operations.
-            </p>
+          <div>
+            <Brand />
+            <p>Software for running PGs, hostels, co-living homes and apartments in India.</p>
           </div>
-          <div className="footer-links">
-            <strong>Explore</strong>
+          <nav aria-label="Product">
+            <strong>Product</strong>
+            {NAV.map(([label, to]) => <Link key={to} to={to}>{label}</Link>)}
+          </nav>
+          <nav aria-label="Company">
+            <strong>Company</strong>
             <Link to="/about">About us</Link>
-            <Link to="/features">Features</Link>
-            <Link to="/for-pg-hostels">Who it is for</Link>
-            <Link to="/pricing">Pricing</Link>
-          </div>
-          <div className="footer-links">
-            <strong>Support</strong>
-            <Link to="/services">Setup services</Link>
-            <Link to="/faq">FAQs</Link>
-            <Link to="/demo">Book a demo</Link>
-            {CONFIG.appUrl && <a href={CONFIG.appUrl}>Sign in</a>}
-          </div>
-          <div className="footer-note">
-            <strong>Built for responsible operations</strong>
-            <p>Tenant documents stay private, with access limited by role and property.</p>
+            <Link to="/faq">Questions</Link>
+            <Link to="/demo">Book a free demo</Link>
+            <a href={CONFIG.appUrl}>Sign in</a>
+          </nav>
+          <div>
+            <strong>Contact</strong>
+            <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>
           </div>
         </div>
-        <div className="wrap footer-bottom"><span>© {new Date().getFullYear()} Stayflow</span><span>PG · Hostel · Co-living · Apartments</span></div>
+        <div className="wrap footer-bottom">© {new Date().getFullYear()} Stayflow</div>
       </footer>
     </>
   );

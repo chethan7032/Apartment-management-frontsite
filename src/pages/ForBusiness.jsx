@@ -1,32 +1,31 @@
-import { useState } from "react";
+import CallToAction from "../components/CallToAction";
 import Seo from "../components/Seo";
 
+const AUDIENCES = [
+  ["PGs and hostels", "Rent by the bed", "Each sharing room has its own beds, and each bed has its own tenant, rent and dues.", ["Single, double and triple sharing, and dormitories of any size", "The room's utility bill split between the people who stayed", "Bed numbers on every tenant record", "Visitor register and complaints"]],
+  ["Apartments", "Rent by the unit", "One household takes the whole flat, with one main tenant and their family on record.", ["Family members and emergency contacts", "Rent and utilities on one invoice", "Notices for the whole building", "Lease end dates you can see coming"]],
+  ["Co-living and mixed portfolios", "Run both together", "Keep PGs and apartments under one login, and give each manager only their own building.", ["A different setup for each property", "One view across all of them", "Separate staff access for each building", "Each property can use its own payment account"]],
+];
+
 export default function ForBusiness() {
-  const audiences = {
-    pg: ["PG and hostels", [["Beds, not just rooms", "Set rooms as single, double or triple sharing."], ["Dues at a glance", "See paid, partial and overdue rent."], ["Meter readings", "Add readings and flow charges into invoices."]]],
-    apt: ["Apartments", [["Units and households", "Record one primary tenant and family members."], ["Combined billing", "Bill rent, utilities and maintenance together."], ["Notices and requests", "Post notices and track resident requests."]]],
-    co: ["Co-living and mixed", [["PG and apartments together", "Run bed and whole-unit properties."], ["One portfolio", "Switch between property and combined views."], ["Separate teams", "Give managers only assigned properties."]]],
-  };
-  const [key, setKey] = useState("pg");
   return (
     <>
-      <Seo title="Software for PG, Hostels and Apartments" description="Stayflow supports PGs, hostels, apartments, co-living properties and mixed portfolios." path="/for-pg-hostels" />
-      <section className="band alt">
+      <Seo title="Software for PGs, Hostels and Apartments" description="Stayflow rents by the bed for PGs and hostels, by the unit for apartments, and runs both for mixed portfolios." path="/for-pg-hostels" />
+      <section className="band page-top">
         <div className="wrap">
-          <div className="eyebrow">Who it is for</div>
-          <h1 className="h2">Built for the way you actually rent.</h1>
-          <div className="seg" role="group" aria-label="Business type">
-            {Object.entries(audiences).map(([id, [label]]) => (
-              <button key={id} aria-pressed={key === id} onClick={() => setKey(id)}>{label}</button>
-            ))}
-          </div>
-          <div className="aud">
-            {audiences[key][1].map(([title, description]) => (
-              <div key={title}><h3>{title}</h3><p>{description}</p></div>
-            ))}
-          </div>
+          <h1>Made for how you rent</h1>
+          <p className="lead">A PG and an apartment block are not run the same way, so Stayflow does not treat them the same.</p>
         </div>
       </section>
+      <div className="wrap feature-list">
+        {AUDIENCES.map(([name, how, text, points]) => (
+          <section key={name}>
+            <div><h2>{name}</h2><p><b>{how}.</b> {text}</p></div>
+            <ul className="ticks">{points.map((point) => <li key={point}>{point}</li>)}</ul>
+          </section>
+        ))}
+      </div>
+      <CallToAction title="Tell us what you run">We will set up a sample of your building for the demo.</CallToAction>
     </>
   );
 }

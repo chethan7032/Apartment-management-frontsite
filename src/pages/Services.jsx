@@ -1,28 +1,29 @@
+import CallToAction from "../components/CallToAction";
 import Seo from "../components/Seo";
 
+const SERVICES = [
+  ["Moving your records", "Send us your Excel files. We add your rooms, tenants and balances."],
+  ["Hosting", "We run Stayflow for you, or set it up on your own server."],
+  ["Online payments", "We connect your Razorpay or Stripe account and test a payment with you."],
+  ["Email reminders", "We connect your email address and set the reminder dates."],
+  ["Changes for your business", "Message templates, fields and steps adjusted to how you work."],
+  ["Training", "We show your staff the daily steps and stay available while you start."],
+];
+
 export default function Services() {
-  const services = [
-    ["Hosting and deployment", "Host and manage the platform, or deploy it on your server."],
-    ["Data migration", "Move rooms, tenants and balances from Excel."],
-    ["Payment setup", "Connect Razorpay or Stripe and test a payment."],
-    ["Email automation setup", "Configure SMTP and scheduled reminders."],
-    ["Customisation", "Adapt templates, fields and workflows."],
-    ["Training and support", "Train staff and provide launch support."],
-  ];
   return (
     <>
-      <Seo title="Setup and Managed Services" description="Stayflow provides hosting, data migration, payment setup, automation setup, customisation, training and support." path="/services" />
-      <section className="band alt">
-        <div className="wrap">
-          <div className="eyebrow">Services</div>
-          <h1 className="h2">We set it up and keep it running.</h1>
-          <div className="cards">
-            {services.map(([title, description]) => (
-              <div className="card" key={title}><h3>{title}</h3><p>{description}</p></div>
-            ))}
+      <Seo title="Setup Services" description="We move your records from Excel, host Stayflow, connect payments and email, and train your staff." path="/services" />
+      <section className="band">
+        <div className="wrap services-grid">
+          <div>
+            <h1>We help you set it up</h1>
+            <p className="lead">You do not have to type in every tenant or work out the settings alone.</p>
           </div>
+          <dl className="portal-list">{SERVICES.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}</dl>
         </div>
       </section>
+      <CallToAction title="Start with one building">Move the rest when the first one is running well.</CallToAction>
     </>
   );
 }

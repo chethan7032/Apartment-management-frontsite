@@ -1,16 +1,17 @@
-import Seo from "../components/Seo";
 import DemoForm from "../components/DemoForm";
+import Seo from "../components/Seo";
+import { CONFIG } from "../config";
 
 export default function Demo() {
   return (
     <>
-      <Seo title="Book a Stayflow Demo" description="Request a free demo of Stayflow for your PG, hostel, co-living property or apartment portfolio." path="/demo" />
-      <section className="band alt">
-        <div className="wrap demo">
+      <Seo title="Book a Free Demo" description="Ask for a free Stayflow demo for your PG, hostel, co-living home or apartments." path="/demo" />
+      <section className="band">
+        <div className="wrap demo-grid">
           <div>
-            <div className="eyebrow">Book a demo</div>
-            <h1 className="h2">See it with your own rooms in mind.</h1>
-            <p className="lead">Tell us what you manage. We will prepare the right walkthrough.</p>
+            <h1>Book a free demo</h1>
+            <p className="lead">Tell us what you manage. We will call you and show Stayflow with rooms and rents like yours.</p>
+            <p className="demo-mail">You can also write to <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>.</p>
           </div>
           <DemoForm />
         </div>

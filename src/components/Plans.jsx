@@ -73,12 +73,12 @@ export default function Plans() {
           <label><input type="radio" name="cycle" checked={yearly} onChange={() => setYearly(true)} /><span>Yearly</span></label>
         </fieldset>
       )}
-      <div className="cards plan-grid">
+      <div className="plan-grid">
         {state.plans.map((plan) => (
-          <article key={plan.slug} className={`card plan${plan.is_featured ? " hl" : ""}`}>
+          <article key={plan.slug} className={`plan${plan.is_featured ? " hl" : ""}`}>
             <div className="plan-head">
               <h2>{plan.name}</h2>
-              {plan.is_featured && <span className="tag">Recommended</span>}
+              {plan.is_featured && <span className="plan-tag">Recommended</span>}
             </div>
             {plan.tagline && <p>{plan.tagline}</p>}
             <Price plan={plan} yearly={yearly} />

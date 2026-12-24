@@ -1,35 +1,34 @@
+import CallToAction from "../components/CallToAction";
 import Seo from "../components/Seo";
+
+const ITEMS = [
+  ["Bills and receipts", "What they owe, what they paid, and a receipt for each payment."],
+  ["Online payment", "Pay an invoice when you have connected Razorpay or Stripe."],
+  ["Documents", "Upload an ID or agreement and see it later. Other tenants cannot."],
+  ["Notices", "Water cuts, holidays and house rules, without a chat group."],
+  ["Requests", "Report a repair or a complaint and see what happened to it."],
+];
 
 export default function ResidentPortal() {
   return (
     <>
-      <Seo title="Resident Portal" description="A mobile-friendly tenant portal for invoices, receipts, documents, notices and help requests." path="/resident-portal" />
-      <section className="band alt">
-        <div className="wrap app-grid">
+      <Seo title="Resident Portal" description="Tenants see bills, receipts, documents, notices and requests in their phone's browser. No app to install." path="/resident-portal" />
+      <section className="band">
+        <div className="wrap portal-grid">
           <div>
-            <div className="eyebrow">Resident portal</div>
-            <h1 className="h2">Your residents, one tap away.</h1>
-            <p className="lead">Residents can check bills, receipts and property updates from a mobile-friendly web portal.</p>
-            <ul className="app-list">
-              <li><i aria-hidden="true">₹</i><div><b>Rent and receipts</b><span>View invoices, balances and receipts.</span></div></li>
-              <li><i aria-hidden="true">ID</i><div><b>Documents</b><span>Upload and view private documents.</span></div></li>
-              <li><i aria-hidden="true">!</i><div><b>Notices</b><span>Read property announcements.</span></div></li>
-              <li><i aria-hidden="true">?</i><div><b>Help requests</b><span>Send requests to the operations team.</span></div></li>
-            </ul>
-            <div className="lang" aria-label="Languages">
-              <div>English<small>EN</small></div><div>తెలుగు<small>TE</small></div><div>हिन्दी<small>HI</small></div><div>ಕನ್ನಡ<small>KN</small></div>
-            </div>
+            <h1>Your tenants can check it themselves</h1>
+            <p className="lead">Every tenant gets a private page that opens in their phone's browser. There is no app to install.</p>
+            <dl className="portal-list">{ITEMS.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}</dl>
+            <p className="languages">Available in <span lang="en">English</span>, <span lang="hi">हिन्दी</span>, <span lang="te">తెలుగు</span> and <span lang="kn">ಕನ್ನಡ</span>.</p>
           </div>
-          <div>
-            <div className="phone" role="img" aria-label="Illustrative resident portal">
-              <div className="top"><span>9:41</span><span>Stayflow</span></div>
-              <div className="hi">Hello, Ravi</div><div className="sub">Room 204 · Bed 2</div>
-              <div className="due"><small>Rent due on 5 Dec</small><strong>₹6,500</strong><span>Pay now</span></div>
-              <div className="rows"><div>Invoices <em>3 open</em></div><div>Receipts <em>12</em></div><div>Documents <em>2</em></div><div>Raise a request <em>→</em></div></div>
-            </div>
+          <div className="phone" role="img" aria-label="Sample resident portal showing ₹7,000 rent due on 5 December, with links to invoices, receipts, documents and requests">
+            <div className="phone-hi">Hello, Ravi<small>Room 204, bed 2</small></div>
+            <div className="phone-due"><small>Rent due on 5 December</small><strong>₹7,000</strong><span>Pay now</span></div>
+            <div className="phone-rows"><div>Invoices <b>1 open</b></div><div>Receipts <b>12</b></div><div>Documents <b>2</b></div><div>Requests <b>1 in progress</b></div></div>
           </div>
         </div>
       </section>
+      <CallToAction title="See the tenant's side in the demo">We will open the owner's screen and the tenant's page side by side.</CallToAction>
     </>
   );
 }

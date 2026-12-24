@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stayflow.example/sitemap.xml
+Sitemap: https://stayflow.de5.net/sitemap.xml
