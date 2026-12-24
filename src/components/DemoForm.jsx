@@ -1,7 +1,10 @@
 import { useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { CONFIG } from "../config";
 
 export default function DemoForm() {
+  const [params] = useSearchParams();
+  const plan = (params.get("plan") || "").slice(0, 100);
   const [values, setValues] = useState({
     name: "",
     phone: "",
@@ -21,7 +24,7 @@ export default function DemoForm() {
     event.preventDefault();
     setCopied("");
     setMessage(
-      `Hello, I would like a demo of ${CONFIG.brand}.\n\nName: ${values.name}\nPhone: ${values.phone}\nBusiness: ${values.type}\nRooms or units: ${values.size || "not given"}\nCity: ${values.city || "not given"}${values.note ? `\nNote: ${values.note}` : ""}`,
+      `Hello, I would like a demo of ${CONFIG.brand}.\n\nName: ${values.name}\nPhone: ${values.phone}\nBusiness: ${values.type}\nRooms or units: ${values.size || "not given"}\nCity: ${values.city || "not given"}${values.note ? `\nNote: ${values.note}` : ""}${plan ? `\nPlan: ${plan}` : ""}`,
     );
   };
 
