@@ -3,7 +3,5 @@ node_modules/
 .env.*
 .vercel/
 *.log
-# Finished reels stay on this PC
-marketing/reels/ready-to-upload/**/*.mp4
-marketing/reels/stayflow-reels/out/stayflow-building-01*.mp4
-marketing/reels/stayflow-reels/public/building-01/soundtrack.wav
+# Reels are kept on this PC, not on GitHub
+marketing/reels/
