@@ -1,311 +1,308 @@
-# Stayflow: 10 Instagram reels
+# Stayflow: 10 Instagram reels for every generation
 
-The reels tell one story in order: who we are, the problems owners know, how Stayflow solves each one, and how to start. Each reel uses a different visual template, so the page never looks repetitive.
+Many PG and hostel owners are 45 to 65 years old and have run their buildings with a register for decades. Their children and managers are 20 to 35 and do everything on a phone. Every reel must work for both.
+
+**The test for each reel:** a 60-year-old owner understands it the first time, without sound. A 25-year-old finds it good enough to share.
+
+## The idea that joins both: one family
+
+The same two people appear through the series.
+
+- **Ramesh uncle, about 60.** He has run his PG for twenty years. He is respected, sharp and a little stubborn. His register, pen, glasses and bunch of keys are always with him.
+- **Anu, his daughter, 24.** She helps after work. She is quick, funny and patient.
+
+Older owners see themselves in Ramesh. Younger viewers see themselves in Anu, and send the reel to their parents. Ramesh is never the joke. He knows the business, and Stayflow simply saves him the running around.
+
+They are 3D characters, and they are made up. Never present them as real customers.
+
+## How we keep it easy to understand
+
+| Rule | What we do |
+| --- | --- |
+| One reel, one idea | If it needs two explanations, it becomes two reels |
+| Show, then say | Every line has a picture of something they already know: a register, keys, cash, a bed, a meter |
+| Home words | "Bill", not "invoice". "All in one place", not "dashboard". "Message", not "notification" |
+| Short lines | About eight words or fewer where we can |
+| Slow pace | One line at a time, with a pause after it. 30 to 42 seconds |
+| Big text | Every spoken line on screen, in letters large enough to read without glasses |
+| Two clear colours | Blue means free or done. Yellow means money is due |
+
+## How we keep it attractive
+
+- 3D scenes with warm light, real textures and smooth camera moves
+- A small smile in every reel, from life in a PG
+- A different visual template each time
+- Real sounds: pages, keys, coins, a pressure cooker, a scooter outside
 
 ## Posting order
 
-| No. | Reel | Template | Length | Status |
+| No. | Reel | The one idea | Template | Status |
 | --- | --- | --- | --- | --- |
-| 1 | Meet Stayflow | One glowing line that draws the whole story | 30 s | To make |
-| 2 | The register goes on the screen | Paper register folding into the app | 30 s | To make |
-| 3 | "Rent sent?" | Chat messages | 28 s | To make |
-| 4 | One month of rent | Flipping 3D calendar | 32 s | To make |
-| 5 | Which beds are free? | 3D building | 34 s | **Ready** |
-| 6 | One electricity bill, three roommates | 3D meter and splitting coins | 30 s | To make |
-| 7 | What your tenant sees | 3D phone close-up | 28 s | To make |
-| 8 | All your buildings, one login | 3D city map | 30 s | To make |
-| 9 | A tour in 40 seconds | Real app screens with camera moves | 40 s | To make |
-| 10 | Move in this week | Big moving text only | 22 s | To make |
+| 1 | Meet Stayflow | Everything in one place | 3D office desk of a PG owner | To make |
+| 2 | The old register | We move your records for you | Register opening like a pop-up book | To make |
+| 3 | "Rent sent?" | Reminders go by themselves | Chat messages | To make |
+| 4 | The 1st of the month | Bills are made for you | Tear-off wall calendar | To make |
+| 5 | Which beds are free? | See your whole building | 3D building | **Ready** |
+| 6 | The electricity fight | The bill is divided fairly | 3D meter and coins | To make |
+| 7 | 11 at night | Tenants find answers themselves | Phone glowing in a dark room | To make |
+| 8 | Three buildings, one uncle | All your buildings together | Toy-like 3D street | To make |
+| 9 | Papa tries it | It is easy to use | Real app screens with a big pointing finger | To make |
+| 10 | Three steps | How to start | Big moving text with a key | To make |
 
-**Pace:** three reels a week (Monday, Wednesday, Friday) finishes the set in about three and a half weeks. Pin reel 1 to the top of the profile.
+**Pace:** three reels a week, on Monday, Wednesday and Friday. Pin reel 1 to the top of the profile.
 
 ---
 
 ## Reel 1: Meet Stayflow
 
-- **Goal:** tell a new visitor what Stayflow is and who it is for.
-- **Template:** a glowing blue line, taken from the S in the logo, travels through a dark 3D space. As it passes, it draws a building, a bed, an invoice, a payment and a receipt. The camera follows it. At the end the same line forms the Stayflow logo.
-- **Hook:** "You run a PG. But who runs the paperwork?"
+- **One idea:** everything about your PG, in one place.
+- **Template:** Ramesh uncle's desk in 3D. A steel tumbler of tea, a wall of keys, a thick register, a phone that keeps ringing.
+- **First picture:** a hand turning register pages, fast, and a ringing phone.
 
-**Voice-over**
+**Script**
 
-> You run a PG. But who runs the paperwork?
-> The rooms. The tenants. The rent. The receipts.
-> Every day, it is all on you.
-> So we built Stayflow.
-> One place for your rooms, your tenants, and your rent.
-> For PGs, hostels and apartments.
-> Stayflow. Follow us, and see how it works.
+> **Narrator:** This is Ramesh uncle. He has run his PG for twenty years.
+> **Narrator:** Thirty beds. One register. And everything else, in his head.
+> **Ramesh:** Who paid? Who left? Which bed is free?
+> **Anu:** Papa. Keep it all here.
+> **Narrator:** Your rooms. Your tenants. Your rent. In one place.
+> **Narrator:** This is Stayflow. For PGs, hostels and apartments.
+> **Ramesh:** Now, I can finish my tea.
 
-**Scenes**
-1. A small light switches on over a desk covered in papers.
-2. The papers lift and turn into the blue line.
-3. The line draws a building, then a bed, an invoice, a payment and a receipt.
-4. The line curls into the logo, and the amber dot lands last.
-5. Name, "For PGs, hostels and apartments", website.
+**Pictures:** the phone rings and pages fly around him. Anu puts a tablet on the desk. Pages, keys and cash fly into it and the desk becomes clean. He lifts his tea, and the steam forms the Stayflow line and logo.
 
-- **Cover text:** Meet Stayflow
-- **Caption:** You run the building. Stayflow handles the paperwork. Rooms, tenants, rent and receipts in one place, for PGs, hostels and apartments. Follow along: we will show one part in each reel.
+- **Cover:** Meet Stayflow, with Ramesh and his tea
+- **Caption:** For everyone who runs a PG from one register and a very good memory. Tag an owner who needs a quiet cup of tea.
 
 ---
 
-## Reel 2: The register goes on the screen
+## Reel 2: The old register
 
-- **Goal:** show that moving from paper and Excel is easy.
-- **Template:** a realistic paper register opens in 3D. Its handwritten rows peel off the page and fold into clean rows on a laptop screen.
-- **Hook:** "How old is your rent register?"
+- **One idea:** you do not have to start again. We move your records for you.
+- **Template:** the register opens like a children's pop-up book. Paper rooms, paper tenants and paper cash stand up from the page.
+- **First picture:** an old register with a rubber band lands on the table in a puff of dust.
 
-**Voice-over**
+**Script**
 
-> How old is your rent register?
-> Pages missing. Numbers crossed out. One copy, in one drawer.
-> Now, imagine this.
-> Every tenant, every room, every payment, on one screen.
-> Search a name, and the full history opens.
-> And you do not have to type it all in. Send us your Excel file. We will move it for you.
-> Stayflow. Book a free demo.
+> **Narrator:** This register knows everything.
+> **Narrator:** Who came. Who left. Who paid.
+> **Ramesh:** Twenty years. All in here.
+> **Anu:** And if it gets wet?
+> **Narrator:** Give your list to us. We put it in Stayflow for you.
+> **Narrator:** Same names. Same rooms. Same rent.
+> **Anu:** Now search any name, Papa.
+> **Ramesh:** Oh! Found him.
 
-**Scenes**
-1. The register drops on a table and dust rises.
-2. Fast page flips with crossed-out numbers.
-3. Rows lift off the paper and land in the app.
-4. A name is typed and a tenant's history opens.
-5. An Excel file slides into the Stayflow logo.
+**Pictures:** pop-up paper rooms rise. A glass of water tips near the page and everyone freezes. The paper people walk off the page and into the screen. Ramesh types a name with one finger and the tenant's page opens.
 
-- **Cover text:** Still using a rent register?
-- **Caption:** One register, one drawer, one copy. Stayflow keeps every tenant, room and payment on one screen, and we move your Excel records for you.
+- **Cover:** What if your register gets wet?
+- **Caption:** You do not have to type twenty years of records again. Send us your list or Excel file and we will move it for you.
 
 ---
 
 ## Reel 3: "Rent sent?"
 
-- **Goal:** make owners smile, because they have all sent these messages.
-- **Template:** a chat screen fills with messages, with typing dots and message sounds. The app shown is a plain design of our own, not any real chat app.
-- **Hook:** the message "Rent sent?" with no reply.
+- **One idea:** the reminder goes by itself.
+- **Template:** chat messages, in a plain design of our own.
+- **First picture:** one message, "Rent sent?", and no reply.
 
-**Voice-over**
+**Script**
 
-> You know this chat.
-> "Rent sent?" ... "Tomorrow, sir." ... "Sent?" ... "Salary not credited, sir."
-> Now multiply it by thirty beds.
-> With Stayflow, the reminder goes by email, before the due date.
-> When the rent is paid, the reminders stop.
-> You do not chase. You just check.
-> Stayflow. Book a free demo.
+> **Ramesh:** Rent sent?
+> **Tenant:** Tomorrow, uncle.
+> **Ramesh:** Rent sent?
+> **Tenant:** Salary not come, uncle.
+> **Narrator:** One tenant is fine. But thirty?
+> **Narrator:** Stayflow sends the reminder for you, by email.
+> **Narrator:** Rent paid? The reminders stop.
+> **Ramesh:** I did not call anyone today!
+> **Anu:** Exactly, Papa.
 
-**Scenes**
-1. One message and a long wait.
-2. Replies arrive, then the camera pulls back to thirty chats at once.
-3. All the chats fold into one list: paid, part paid, due.
-4. A reminder email flies out. The status turns to "Paid".
-5. The phone goes quiet. Logo.
+**Pictures:** excuses pile up like a tower of messages, and Ramesh looks at it over his glasses. The tower becomes a short list with yellow and blue marks. The phone goes quiet.
 
-- **Cover text:** "Rent sent?"
-- **Caption:** Tag an owner who sends this message every month. Stayflow sends rent reminders by email and stops them once the rent is paid.
+- **Cover:** "Tomorrow, uncle."
+- **Caption:** What is the best excuse you have heard? Tell us in the comments. Stayflow sends the rent reminder by email, and stops when the rent is paid.
 
 ---
 
-## Reel 4: One month of rent
+## Reel 4: The 1st of the month
 
-- **Goal:** explain the full monthly cycle.
-- **Template:** a large 3D desk calendar. Pages flip, and each date opens like a small door with something happening inside.
-- **Hook:** "What if the 1st of the month was a quiet day?"
+- **One idea:** the bills are made for you.
+- **Template:** a tear-off wall calendar, the kind that hangs in every office. Each page tears off and shows a small scene.
+- **First picture:** a hand tears off the last page. A big red "1" appears.
 
-**Voice-over**
+**Script**
 
-> What if the first of the month was a quiet day?
-> On the first, every invoice is created. You do nothing.
-> Before the due date, reminders go out.
-> Rent comes in. Cash, UPI or bank. You record it, and the receipt is sent.
-> Someone joined on the fifteenth? They pay only for the days they stayed.
-> At the end of the month, you see exactly what is left.
-> Stayflow. Book a free demo.
+> **Narrator:** The first of the month. The longest day.
+> **Ramesh:** Thirty bills. My hand is paining.
+> **Narrator:** In Stayflow, the bills are ready on their own.
+> **Narrator:** Rent, and electricity, on one bill.
+> **Narrator:** Money comes. You mark it. The receipt goes.
+> **Narrator:** And on the last day, you see who is left.
+> **Ramesh:** Only two!
 
-**Scenes**
-1. The calendar shows the 1st, and invoices fly out like birds.
-2. Pages flip to the due date and envelopes leave.
-3. Coins and a UPI tick land, and a receipt prints.
-4. The 15th opens and half a month lights up.
-5. The last page shows paid, part paid and overdue.
+**Pictures:** a mountain of bill books. The calendar page turns blue and thirty bills print by themselves. Cash and a UPI tick land. The last page shows 28 blue marks and two yellow.
 
-- **Cover text:** One month of rent, on its own
-- **Caption:** Invoices on the 1st. Reminders before the due date. Receipts when rent comes in. This is a normal month with Stayflow.
-- **Check before posting:** charging by the day is a setting on each property.
+- **Cover:** 30 bills. 0 pens.
+- **Caption:** What do you do on the 1st of every month? With Stayflow, the bills are ready before your tea.
 
 ---
 
 ## Reel 5: Which beds are free? (ready)
 
-- **Goal:** show the building view, the strongest single feature.
-- **Template:** a 3D building you can see into. Free beds slide out in blue, and beds with rent due slide out in yellow.
-- **Hook:** "How many beds are free in your PG right now?"
-- **Files:** `ready-to-upload/05-which-beds-are-free/`
-
-**Voice-over**
-
-> How many beds are free in your PG right now?
-> You call the building. You check the register. And you wait.
-> Or, you just open Stayflow.
-> The blue beds are free. The yellow ones have rent due.
-> The invoice, the reminder and the receipt all go out by email.
-> Stayflow. For PGs, hostels and apartments. Book a free demo.
-
-- **Cover text:** The blue beds are free
+- **One idea:** see your whole building at once.
+- **Template:** a 3D building you can see into. Blue beds are free, yellow beds have rent due.
+- **Folder:** `ready-to-upload/05-which-beds-are-free/`
+- **Script:** as recorded. It has a narrator only, so it also works as an ad by itself.
+- **Cover:** The blue beds are free
 - **Caption:** in `caption.txt` in the same folder.
 
 ---
 
-## Reel 6: One electricity bill, three roommates
+## Reel 6: The electricity fight
 
-- **Goal:** solve a fight that happens in every shared room.
-- **Template:** a 3D electricity meter with spinning digits. The bill breaks into coins that roll to each roommate.
-- **Hook:** "Three roommates. One electricity bill. Who pays what?"
+- **One idea:** the bill is divided fairly.
+- **Template:** an old electricity meter in 3D, with a spinning wheel and coins.
+- **First picture:** three roommates pointing at each other under one bulb.
 
-**Voice-over**
+**Script**
 
-> Three roommates. One electricity bill. Who pays what?
-> One of them joined last week. So now, it is a fight.
-> In Stayflow, you enter the meter reading once.
-> Split it equally. Or by the days each person stayed.
-> Each share goes straight onto their invoice.
-> No calculator. No argument.
-> Stayflow. Book a free demo.
+> **Tenant 1:** I was not even here!
+> **Tenant 2:** You used the heater!
+> **Ramesh:** Stop! Every month, the same fight.
+> **Narrator:** Enter the meter reading, one time.
+> **Narrator:** Stayflow divides it. Stayed more days, pay more.
+> **Narrator:** Stayed fewer days, pay less.
+> **Tenant 1:** Okay. That is fair.
+> **Ramesh:** Peace, at last.
 
-**Scenes**
-1. Meter digits spin fast with a red glow.
-2. Three beds, three people, and one bill dropping between them.
-3. The reading is typed in once.
-4. Coins roll out: 30 days, 30 days, 7 days.
-5. Three invoices, each with its own amount.
+**Pictures:** the meter wheel spins faster as they argue. One reading goes in. Coins roll out into three steel plates: 30 days, 30 days, 7 days. The bulb becomes calm and warm.
 
-- **Example numbers:** a bill of ₹1,340. Stays of 30, 30 and 7 days give ₹600, ₹600 and ₹140.
-- **Cover text:** Who pays the electricity bill?
-- **Caption:** Enter the meter reading once. Stayflow splits it equally or by days stayed, and adds each share to the right invoice.
+- **Example:** a bill of ₹1,340 for 30, 30 and 7 days gives ₹600, ₹600 and ₹140.
+- **Cover:** "I was not even here!"
+- **Caption:** Every PG has this fight. Enter the reading once, and each person's share goes on their own bill.
 
 ---
 
-## Reel 7: What your tenant sees
+## Reel 7: 11 at night
 
-- **Goal:** show that tenants get a better experience too.
-- **Template:** a floating 3D phone. The camera moves close to the glass, and each screen lifts off as a layer.
-- **Hook:** "Your tenant has a question at 11 at night."
+- **One idea:** tenants find the answers themselves.
+- **Template:** a dark bedroom lit by one phone.
+- **First picture:** a clock shows 11:04 and the phone lights up Ramesh's sleeping face.
 
-**Voice-over**
+**Script**
 
-> Your tenant has a question, at eleven at night.
-> "How much do I owe?" "Where is my receipt?"
-> They do not call you. They open their own page.
-> Their bill. Their receipts. Their documents.
-> The tap is leaking? They report it there, and see when it is fixed.
-> No app to install. It opens in the browser.
-> Stayflow. Good for owners. Good for tenants.
+> **Tenant:** Uncle, how much is my rent?
+> **Ramesh:** At eleven at night?
+> **Narrator:** With Stayflow, every tenant has their own page.
+> **Narrator:** Their bill. Their receipt. Their papers.
+> **Narrator:** Tap leaking? They tell you there.
+> **Narrator:** Nothing to install. It opens on any phone.
+> **Anu:** Good night, Papa.
 
-**Scenes**
-1. A dark room, and a phone lights up at 11:04 pm.
-2. The bill lifts off the screen, then receipts and documents.
-3. A leaking tap request changes to "Completed".
-4. The owner is asleep and the phone stays silent.
-5. Logo.
+**Pictures:** the ringing phone shakes a glass of water. The tenant opens their page instead, and bill, receipt and papers float up like lanterns. Ramesh's phone goes dark. He pulls up his blanket and smiles.
 
-- **Cover text:** 11 pm. Tenant has a question.
-- **Caption:** Bills, receipts, documents and repair requests, on a private page for every tenant. No app to install.
+- **Cover:** 11:04 pm. The phone rings.
+- **Caption:** What is the latest call you have had from a tenant? Now they can check their own bill, receipt and papers.
 
 ---
 
-## Reel 8: All your buildings, one login
+## Reel 8: Three buildings, one uncle
 
-- **Goal:** reach owners with more than one property.
-- **Template:** a night city seen from above as a 3D map. Your buildings light up one by one, and lines connect them.
-- **Hook:** "Two PGs. One apartment block. Three different registers?"
+- **One idea:** all your buildings together.
+- **Template:** a small 3D street that looks like a toy model, seen from above.
+- **First picture:** Ramesh on his scooter with three registers under his arm.
 
-**Voice-over**
+**Script**
 
-> Two PGs. One apartment block. Three different registers?
-> Bring them together.
-> See every building in one place. Or open just one.
-> Beds for the PG. Flats for the apartments. Each one works its own way.
-> And your manager? He sees only his building.
-> You see everything.
-> Stayflow. Book a free demo.
+> **Narrator:** Morning, first PG. Afternoon, second PG.
+> **Narrator:** Evening, the apartments.
+> **Ramesh:** My scooter knows the way by itself.
+> **Narrator:** With Stayflow, see all three from your chair.
+> **Narrator:** Your manager sees only his own building.
+> **Narrator:** You see everything.
+> **Anu:** So, where are you going?
+> **Ramesh:** For a walk!
 
-**Scenes**
-1. A dark city with three buildings, each with its own register.
-2. The registers disappear and lines connect the buildings.
-3. The camera flies into a PG, then an apartment block.
-4. A manager stands in one lit building while the others stay dark for him.
-5. Pull back: the owner's view, with all of them lit.
+**Pictures:** the scooter zips around the street faster and faster. The three buildings light up and slide together in front of his chair. The scooter rests under a tree.
 
-- **Cover text:** 3 buildings. 1 login.
-- **Caption:** PGs by the bed, apartments by the flat, all in one login. Give each manager only the building they look after.
+- **Cover:** 3 buildings. 1 scooter.
+- **Caption:** How many buildings do you look after? See them all together, and give each manager only their own.
 
 ---
 
-## Reel 9: A tour in 40 seconds
+## Reel 9: Papa tries it
 
-- **Goal:** proof. Show the real product to people who are nearly ready.
-- **Template:** real screens recorded from the app with sample data. The camera zooms and glides between them.
-- **Hook:** "Here is Stayflow. The real thing, in forty seconds."
+- **One idea:** it is easy to use.
+- **Template:** the real app, recorded with sample data. A large pointing finger shows each touch, and the screen zooms in so the words are big.
+- **First picture:** Ramesh cleans his glasses. "Show me."
 
-**Voice-over**
+**Script**
 
-> Here is Stayflow. The real thing, in forty seconds.
-> This is your dashboard. Beds, rent, and work waiting for you.
-> Open a floor. Pick a free bed. Add the tenant.
-> Create this month's invoices, in one click.
-> Record a payment. The receipt is ready.
-> A repair request comes in. Give it to someone, and follow it.
-> And at the end of the month, your report.
-> Want to try it with your own building? Book a free demo.
+> **Ramesh:** Show me. But slowly.
+> **Anu:** This is your building. Blue is free.
+> **Ramesh:** I press here?
+> **Anu:** Yes. Now write the name. Save.
+> **Ramesh:** That is all?
+> **Anu:** Money came? Press here. The receipt is ready.
+> **Ramesh:** Hm. This is easier than your phone.
+> **Narrator:** Stayflow. In English, Hindi, Telugu and Kannada.
 
-**Scenes:** dashboard, floor and bed view, add tenant, create invoices, record payment, maintenance, report.
+**Pictures:** real screens only: building, add tenant, record payment, receipt, language change.
 
-- **Cover text:** The real app, in 40 seconds
-- **Caption:** No mockups. This is what you open every morning.
+- **Cover:** "Show me. But slowly."
+- **Caption:** Watch this with your father. The app works in English, Hindi, Telugu and Kannada.
 - **Rule:** sample names and numbers only, never a real tenant.
 
 ---
 
-## Reel 10: Move in this week
+## Reel 10: Three steps
 
-- **Goal:** bookings. This is the reel to boost as an ad.
-- **Template:** only big moving text, bright colours and strong beats. No pictures.
-- **Hook:** "Your next rent day can be different."
+- **One idea:** how to start.
+- **Template:** big moving text. A door key turns once for each step, and the door opens at the end.
+- **First picture:** a hand holding a key with a Stayflow tag.
 
-**Voice-over**
+**Script**
 
-> Your next rent day can be different.
-> Step one. Book a free demo.
-> Step two. Send us your Excel file.
-> Step three. We set it up with you.
-> That is it.
-> Stayflow. For PGs, hostels and apartments. The link is in our bio.
+> **Narrator:** Want this for your PG? Three steps.
+> **Narrator:** One. Book a free demo.
+> **Narrator:** Two. Give us your list.
+> **Narrator:** Three. We set it up, with you.
+> **Ramesh:** I did it. You can too.
+> **Narrator:** Stayflow. Press the link on our page.
 
-**Scenes:** each step fills the whole screen and pushes the last one out.
+**Pictures:** the key turns three times with a loud click. The door opens on Ramesh and Anu having tea in a clean office.
 
-- **Cover text:** 3 steps to a quiet rent day
-- **Caption:** 1. Book a free demo. 2. Send your Excel file. 3. We set it up with you. Link in bio.
+- **Cover:** 3 steps. That is all.
+- **Caption:** 1. Book a free demo. 2. Give us your list or Excel file. 3. We set it up with you. Link in bio.
+- **Use:** this is the reel to boost as an ad.
 
 ---
 
-## Rules for every reel
+## Production rules
 
-- **Size:** 1080 x 1920, 30 frames a second, 22 to 40 seconds.
-- **First second:** the hook is on screen from the first frame, because many people watch without sound.
-- **Text:** every spoken line also appears on screen. Keep text away from the bottom fifth and the right edge, where Instagram puts its buttons.
-- **Voice:** the same Indian English voice in every reel, with pauses between lines.
-- **Colours:** night blue `#17213B`, blue `#2C8CFF`, sky `#70D2FF`, amber `#FFC247`. Blue means free or done. Amber means something is due.
+- **Size:** 1080 x 1920, 30 frames a second.
+- **First second:** the first picture and first words are there from the first frame.
+- **Text size:** spoken lines at least 80 pixels high on the 1080-wide frame, labels at least 44. Keep the bottom fifth and right edge clear, where Instagram puts its buttons.
+- **Voices:** three fixed voices for the whole series. Narrator: a warm woman. Ramesh: a man of about 60, deep and kind. Anu: a woman of about 24, bright and quick.
+- **Colours:** night blue `#17213B`, blue `#2C8CFF`, sky `#70D2FF`, amber `#FFC247`, with warm wood, brass and tea colours in Ramesh's world.
 - **Ending:** logo, one action and `stayflow.de5.net`, held for at least three seconds.
-- **Truth:** show only what the app does today. Reminders and receipts go by email. There are no WhatsApp messages, late fees or photos on repair requests. Do not put prices in a video, because they can change in the portal.
+- **Truth:** show only what the app does today. Reminders and receipts go by email. There are no WhatsApp messages, late fees or photos on repair requests. No prices in a video, because they can change.
+- **Respect:** never laugh at age, language, or someone who is new to phones.
 
 **Hashtags:** use five to eight that fit the reel, and put your own city in the last one.
-`#Stayflow #PGOwner #PGManagement #HostelManagement #PropertyManagement #CoLiving #ApartmentManagement #RentCollection #YourCity`
+`#Stayflow #PGOwner #PGLife #HostelLife #PGManagement #HostelManagement #CoLiving #ApartmentManagement #YourCity`
+
+## Check before each reel is finished
+
+1. Show it to one person above 50 and one below 30, without explaining it.
+2. Ask both: "What does it do?" If either cannot answer in one sentence, make it simpler.
+3. Watch it once with the sound off.
 
 ## For each finished reel
 
-Each one gets a folder in `ready-to-upload`, named by its posting number, with the video, `cover.png` and `caption.txt`.
-
-After posting, note the views, average watch time, saves and link taps after seven days. Make more of the two templates that do best.
+Each one gets a folder in `ready-to-upload`, named by its posting number, with the video, `cover.png` and `caption.txt`. After seven days, note the views, average watch time, saves and shares. Shares matter most here, because children sending it to parents is the goal.
 
 ## Ideas for later
 
-Security deposit at move-out, staff access, notice board, visitor register, private documents, partial payments, reports for the accountant, a customer story once we have one.
+Returning the deposit, a new manager's first day, the notice nobody read, the visitor book, half payments, a real customer's story once we have one.
