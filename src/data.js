@@ -39,7 +39,7 @@ export const FEATURES = [
 
 export const FAQ_ITEMS = [
   ["Does it work for both PGs and apartments?", "Yes. You choose for each property. PGs and hostels are rented by the bed, apartments by the whole unit."],
-  ["Can I manage more than one property?", "Yes. You can look at one property or all of them together. The number you can add depends on your plan."],
+  ["Can I manage more than one property?", "Yes. You can look at one property or all of them together. Every plan lets you add as many as you run."],
   ["Do my tenants need to install an app?", "No. Tenants open the resident portal in their phone's browser."],
   ["What happens when someone joins in the middle of the month?", "You can bill only the days they stay, or the full month. It is a setting on each property."],
   ["Can tenants pay online?", "Yes, once you connect your own Razorpay or Stripe account. You can also record cash, UPI, bank, cheque and card payments yourself."],
