@@ -63,6 +63,8 @@ export default function Layout() {
             <Link to="/faq">Questions</Link>
             <Link to="/demo">Book a free demo</Link>
             <a href={CONFIG.appUrl}>Sign in</a>
+            <a href="/privacy">Privacy policy</a>
+            <a href="/delete-account">Delete an account</a>
           </nav>
           <div>
             <strong>Contact</strong>
